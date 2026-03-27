@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Metadados fundamentais -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quem está assistindo</title>
+
+    <!-- Link para o arquivo de estilos CSS principal -->
+    <link rel="stylesheet" href="style/styles.css">
+</head>
+<body>
+    <!-- Container principal que representa a tela inteira do estilo Netflix -->
+    <div class="netflix-container">
+
+        <!-- Cabeçalho com o logotipo estilizado da Netflix -->
+        <header class="netflix-header">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Logonetflix.png" alt="Netflix" class="netflix-logo" />
+            <!-- Botão para alternar entre dark e light mode -->
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar tema">🌙</button>
+        </header>
+
+        <!-- Conteúdo principal da página "Quem está assistindo" -->
+        <main class="netflix-main">
+            <h1 class="who-watching">Quem está assistindo?</h1>
+
+            <!-- Grid de perfis de usuário -->
+            <div class="profiles-grid">
+
+                <!-- Perfil de usuário 1 -->
+                <a href="catalogo/catalogo.html" class="profile-link">
+                    <div class="profile">
+                        <img src="assets/joao.jfif" alt="Perfil João" />
+                        <p>João</p>
+                    </div>
+                </a>
+
+                <!-- Perfil de usuário 2 -->
+                <a href="catalogo/catalogo.html" class="profile-link">
+                    <div class="profile">
+                        <img src="assets/maria.jfif" alt="Perfil Maria" />
+                        <p>Maria</p>
+                    </div>
+                </a>
+
+                <!-- Perfil de usuário 3 -->
+                <a href="catalogo/catalogo.html" class="profile-link">
+                    <div class="profile">
+                        <img src="assets/pedro.jfif" alt="Perfil Pedro" />
+                        <p>Pedro</p>
+                    </div>
+                </a>
+
+                <!-- Cartão de adicionar novo perfil -->
+                <div class="profile add-profile">
+                    <div class="add-icon">+</div>
+                    <p>Adicionar perfil</p>
+                </div>
+
+            </div>
+        </main>
+
+        <!-- Rodapé com links de configurações e suporte -->
+        <footer class="netflix-footer">
+            <a href="#">Gerenciar perfis</a>
+            <a href="#">Conta</a>
+            <a href="#">Centro de ajuda</a>
+            <a href="#">Sair</a>
+        </footer>
+
+    </div>
+
+    <!-- Script para funcionalidade de toggle de tema -->
+    <script src="js/theme-toggle.js"></script>
+
+    <!-- Script para gerenciamento de perfis -->
+    <script src="js/profile-manager.js"></script>
+</body>
+</html>
